@@ -1,0 +1,98 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  background: linear-gradient(180deg, rgba(11,18,32,.75), rgba(11,18,32,.35));
+  border-bottom: 1px solid var(--border);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1rem;
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: .3px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.nav a {
+  color: var(--text);
+  opacity: .85;
+  padding: 10px 6px;
+  border-radius: 8px;
+  transition: .25s;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  opacity: 1;
+  color: var(--accent);
+}
+
+.active {
+  color: var(--accent);
+  opacity: 1;
+}
+
+.burger {
+  display: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.bar,
+.barActive {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+  background: var(--text);
+  transition: transform .3s, opacity .3s;
+}
+
+@media (max-width: 860px) {
+  .burger {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    right: 16px;
+    top: 64px;
+    display: grid;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 14px;
+    border-radius: 14px;
+    width: min(260px, 90vw);
+    box-shadow: var(--shadow);
+    transform-origin: top right;
+    transform: scale(.98);
+    opacity: 0;
+    pointer-events: none;
+    transition: .2s ease;
+  }
+
+  .navOpen {
+    transform: scale(1);
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

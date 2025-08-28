@@ -1,0 +1,17 @@
+.skill-badge {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 6px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #0f172a;
+}
+
+.skill-card {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.skill-group {
+  margin-top: 0;
+}
