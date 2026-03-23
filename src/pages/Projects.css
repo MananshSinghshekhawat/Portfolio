@@ -1,0 +1,16 @@
+.projects-section {
+  padding: 80px 0;
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 16px auto 0;
+  line-height: 1.6;
+}
