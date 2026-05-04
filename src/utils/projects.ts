@@ -3,11 +3,11 @@ import { Project } from "../components/ProjectCard/ProjectCard";
 export const projects: Project[] = [
   {
     id: "p1",
-    title: "NexusChat",
-    description: "⚡ A blazing-fast real-time chat app with authentication, file sharing, and online presence tracking.",
-    tech: ["React", "TypeScript", "Node.js", "PostgreSQL", "WebSocket"],
-    liveUrl: "https://example.com/chat",
-    repoUrl: "https://github.com/MananshSinghshekhawat/chatbot"
+    title: "Nexus Social Hub",
+    description: "Nexus Social Hub is a next-generation social networking platform designed for seamless connection and interaction.",
+    tech: ["React", "TypeScript", "Node.js", "MongoDB", "WebSocket", "AI", "JWT"],
+    liveUrl: "https://nexus-social-hub-media.vercel.app/",
+    repoUrl: "https://github.com/MananshSinghshekhawat/nexus-social-hub"
   },
   {
     id: "p2",
@@ -20,8 +20,8 @@ export const projects: Project[] = [
     id: "p3",
     title: "ML-TASK",
     description: "🤖 An ML-powered engine to analyze company data and predict insights like profit, loss, and performance trends.",
-    tech: ["React", "Vite", "Tailwind", "Framer Motion"],
-    liveUrl: "https://github.com/MananshSinghshekhawat/ML-Task"
+    tech: ["React", "Vite", "Tailwind", "Framer Motion", "ML", "Python"],
+    repoUrl: "https://github.com/MananshSinghshekhawat/ML-Task"
   },
   {
     id: "p4",
@@ -30,4 +30,11 @@ export const projects: Project[] = [
     tech: ["C++", "graphics.h"],
     repoUrl: "https://github.com/MananshSinghshekhawat/c-projects"
   },
+  {
+    id: "p5",
+    title: "Amazon-ML-Challenge",
+    description: "📦 An ML-powered tool using a Random Forest model and SQL to predict product price, quantity, and quality from its ID, providing comprehensive product insights.",
+    tech: ["Python", "Random Forest", "ML", "SQL"],
+    repoUrl: "https://github.com/MananshSinghshekhawat/Amazon-ML-Challenge"
+  }
 ];
