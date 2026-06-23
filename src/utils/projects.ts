@@ -1,6 +1,15 @@
 import { Project } from "../components/ProjectCard/ProjectCard";
 
 export const projects: Project[] = [
+  // {
+  //   id: "p5",
+  //   title: "New Project Template",
+  //   description: "A description of the project.",
+  //   tech: ["React", "Node.js", "Express"],
+  //   image: "https://example.com/image.jpg", // Optional
+  //   liveUrl: "https://example.com/live", // Optional
+  //   repoUrl: "https://github.com/your-username/repo" // Optional
+  // },
   {
     id: "p1",
     title: "Nexus Social Hub",
